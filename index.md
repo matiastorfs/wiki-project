@@ -1,2 +1,3 @@
 # Mijn Wiki-projectnnWelkom op de wiki over rainbow six siege. Hier vind je het doel, de characters die je kunt gebruiken en maps... 
 
+n## Inhoudn- [Doel van het spel](doel.md)n- [Operators](operators.md)n- [Maps](maps.md)
